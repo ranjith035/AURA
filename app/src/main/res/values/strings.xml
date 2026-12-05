@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">AURA</string>
+    <string name="accessibility_service_description">Optional AURA UI Bridge: lets you inspect visible UI elements and (x, y) coordinates or approve taps for explicit tasks. Never captures passwords or PINs.</string>
+</resources>

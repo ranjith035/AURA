@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer AURA ring -->
+    <path
+        android:pathData="M54,24A30,30 0,1 1,24 54"
+        android:strokeWidth="4.5"
+        android:strokeColor="#3DDBD9"
+        android:strokeLineCap="round" />
+    <!-- Stylized 'A' + spark core -->
+    <path
+        android:fillColor="#78A9FF"
+        android:pathData="M54,32L37,72H44.5L48.5,62H59.5L63.5,72H71L54,32ZM50.8,56L54,47.2L57.2,56H50.8Z" />
+    <!-- Center privacy spark -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,20L56,26L62,28L56,30L54,36L52,30L46,28L52,26Z" />
+</vector>
