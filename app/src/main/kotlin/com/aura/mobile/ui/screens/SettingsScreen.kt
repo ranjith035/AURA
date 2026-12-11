@@ -33,6 +33,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import com.aura.mobile.BuildConfig
 import com.aura.mobile.core.data.preferences.ThemeMode
 import com.aura.mobile.core.domain.security.Capability
 import com.aura.mobile.ui.AuraViewModel
@@ -297,6 +298,34 @@ fun SettingsScreen(viewModel: AuraViewModel) {
                 text = "[${event.eventType}] ${event.detail}",
                 style = MaterialTheme.typography.bodySmall
             )
+        }
+
+        item {
+            Text("About AURA", style = MaterialTheme.typography.titleMedium, fontWeight = FontWeight.Bold)
+            Spacer(Modifier.height(6.dp))
+            Card(modifier = Modifier.fillMaxWidth()) {
+                Column(modifier = Modifier.padding(14.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+                    Text(
+                        text = "AURA — Autonomous User-centric Runtime Assistant",
+                        fontWeight = FontWeight.SemiBold,
+                        style = MaterialTheme.typography.bodyMedium
+                    )
+                    Text(
+                        text = "Version ${BuildConfig.VERSION_NAME} · Offline-First Android AI Agent",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.primary
+                    )
+                    Text(
+                        text = "Runs local models via LiteRT-LM (.litertlm) and MediaPipe GenAI (.task/.bin) with bounded multi-step execution, Room FTS4 memory, WorkManager background tasks, and opt-in Accessibility & Web tools.",
+                        style = MaterialTheme.typography.bodySmall
+                    )
+                    Text(
+                        text = "License: Apache-2.0",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant
+                    )
+                }
+            }
         }
     }
 }

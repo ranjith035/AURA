@@ -10,6 +10,17 @@
 
 ---
 
+## About
+
+**AURA** (**A**utonomous **U**ser-centric **R**untime **A**ssistant) is an open-source, privacy-first personal AI agent built natively for Android in Kotlin and Jetpack Compose. It is designed around a simple promise: **your assistant should run on your own device, respect explicit permissions, survive Android background limits, and never hide what it is doing.**
+
+- **Repository**: [github.com/ranjith035/AURA](https://github.com/ranjith035/AURA)
+- **Architecture**: Clean multi-module Kotlin (`:app`, `:core:domain`, `:core:data`) with model-independent `ModelProvider` orchestration
+- **On-Device Runtimes**: LiteRT-LM (`.litertlm`, multimodal vision + text) & MediaPipe GenAI (`.task` / `.bin`)
+- **License**: Apache-2.0
+
+---
+
 ## Why AURA?
 
 Most mobile AI apps are thin cloud chat wrappers. **AURA** brings a **Hermes-style autonomous agent runtime** directly onto your Android phone—running locally with deterministic policy enforcement, persistent execution checkpoints, and human-in-the-loop approvals.
